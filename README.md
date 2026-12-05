@@ -11,7 +11,7 @@
 
 > A short, hand-curated list of Go libraries and tools that are actually worth using. Not a directory of everything that exists.
 
-53 projects in 19 categories. Every entry is added by a human through a pull request and checked against the [entry rules](CONTRIBUTING.md#entry-rules) by CI. An entry earns its place by covering something no listed project does, or by doing it better. Within each category the 10 most-starred projects are shown first and the rest are folded under More. Archived repositories are removed automatically. Stars were last refreshed on 2026-12-04.
+52 projects in 19 categories. Every entry is added by a human through a pull request and checked against the [entry rules](CONTRIBUTING.md#entry-rules) by CI. An entry earns its place by covering something no listed project does, or by doing it better. Within each category the 10 most-starred projects are shown first and the rest are folded under More. Archived repositories are removed automatically. Stars were last refreshed on 2026-12-05.
 
 Search, filter and sort the full list at [floatdrop.github.io/awesome-go](https://floatdrop.github.io/awesome-go/).
 
@@ -74,7 +74,6 @@ Argument parsing, terminal UIs and everything else for building CLIs.
 Goroutine pools, structured concurrency, synchronization helpers and actor frameworks.
 
 - <img src="badges/stars/alitto--pond.svg" alt="2.2k stars" align="absmiddle"> [pond](https://github.com/alitto/pond) - Bounded worker pool with generics, result groups, context cancellation and subpools.
-- <img src="badges/stars/floatdrop--grpcproc.svg" alt="1 star" align="absmiddle"> [grpcproc](https://github.com/floatdrop/grpcproc) - Erlang-style processes with typed protobuf mailboxes and monitors across nodes, on a gRPC server.
 
 ## Configuration
 
@@ -101,7 +100,7 @@ Drivers, query builders, ORMs, migrations, embedded and distributed stores.
 - <img src="badges/stars/uptrace--bun.svg" alt="5k stars" align="absmiddle"> [bun](https://github.com/uptrace/bun) - SQL-first ORM over database/sql with a query builder, relations, hooks and migrations.
 - <img src="badges/stars/blockloop--scan.svg" alt="614 stars" align="absmiddle"> [scan](https://github.com/blockloop/scan) - Map database/sql rows onto structs, slices and primitives using struct tags.
 - <img src="badges/stars/duckdb--duckdb-go.svg" alt="321 stars" align="absmiddle"> [duckdb-go](https://github.com/duckdb/duckdb-go) - Official database/sql driver for DuckDB, the embedded analytical engine, with Appender and Arrow.
-- <img src="badges/stars/modernc-org--sqlite.svg" alt="138 stars" align="absmiddle"> [modernc.org/sqlite](https://github.com/modernc-org/sqlite) - SQLite translated from C, so database/sql gets an embedded database without cgo or a C toolchain.
+- <img src="badges/stars/modernc-org--sqlite.svg" alt="139 stars" align="absmiddle"> [modernc.org/sqlite](https://github.com/modernc-org/sqlite) - SQLite translated from C, so database/sql gets an embedded database without cgo or a C toolchain.
 
 ## Dependency Injection
 
@@ -165,7 +164,7 @@ Retries, backoff, circuit breakers and other patterns for surviving failing depe
 Assertions, mocks, fixtures and integration test helpers.
 
 - <img src="badges/stars/stretchr--testify.svg" alt="26k stars" align="absmiddle"> [testify](https://github.com/stretchr/testify) - Assertions, mocks and suites that work with the standard testing package.
-- <img src="badges/stars/testcontainers--testcontainers-go.svg" alt="5k stars" align="absmiddle"> [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - Throwaway Docker containers for integration tests, with ready modules for databases and brokers.
+- <img src="badges/stars/testcontainers--testcontainers-go.svg" alt="5.1k stars" align="absmiddle"> [testcontainers-go](https://github.com/testcontainers/testcontainers-go) - Throwaway Docker containers for integration tests, with ready modules for databases and brokers.
 - <img src="badges/stars/google--go-cmp.svg" alt="4.7k stars" align="absmiddle"> [go-cmp](https://github.com/google/go-cmp) - Equality comparison of arbitrary values for tests, with readable diffs and custom options.
 
 ## Utilities
