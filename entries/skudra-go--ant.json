@@ -3,6 +3,7 @@
   "repo": "skudra-go/ant",
   "description": "Typed ORM over plain structs with compiler-checked queries, change tracking and migrations.",
   "category": "databases",
+  "added": "2026-12-06",
   "exempt": [
     "age",
     "stars"
