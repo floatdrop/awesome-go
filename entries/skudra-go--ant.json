@@ -1,0 +1,10 @@
+{
+  "$schema": "../schema/entry.schema.json",
+  "repo": "skudra-go/ant",
+  "description": "Typed ORM over plain structs with compiler-checked queries, change tracking and migrations.",
+  "category": "databases",
+  "exempt": [
+    "age",
+    "stars"
+  ]
+}
