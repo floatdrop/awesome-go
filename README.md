@@ -11,7 +11,7 @@
 
 > A short, hand-curated list of Go libraries and tools that are actually worth using. Not a directory of everything that exists.
 
-52 projects in 19 categories. Every entry is added by a human through a pull request and checked against the [entry rules](CONTRIBUTING.md#entry-rules) by CI. An entry earns its place by covering something no listed project does, or by doing it better. Within each category the 10 most-starred projects are shown first and the rest are folded under More. Archived repositories are removed automatically. Stars were last refreshed on 2026-12-10.
+52 projects in 19 categories. Every entry is added by a human through a pull request and checked against the [entry rules](CONTRIBUTING.md#entry-rules) by CI. An entry earns its place by covering something no listed project does, or by doing it better. Within each category the 10 most-starred projects are shown first and the rest are folded under More. Archived repositories are removed automatically. Stars were last refreshed on 2026-12-11.
 
 Search, filter and sort the full list at [floatdrop.github.io/awesome-go](https://floatdrop.github.io/awesome-go/).
 
@@ -99,8 +99,8 @@ Drivers, query builders, ORMs, migrations, embedded and distributed stores.
 - <img src="badges/stars/jackc--pgx.svg" alt="15k stars" align="absmiddle"> [pgx](https://github.com/jackc/pgx) - PostgreSQL driver and toolkit with a native API, connection pool, binary protocol and COPY support.
 - <img src="badges/stars/blockloop--scan.svg" alt="614 stars" align="absmiddle"> [scan](https://github.com/blockloop/scan) - Map database/sql rows onto structs, slices and primitives using struct tags.
 - <img src="badges/stars/duckdb--duckdb-go.svg" alt="321 stars" align="absmiddle"> [duckdb-go](https://github.com/duckdb/duckdb-go) - Official database/sql driver for DuckDB, the embedded analytical engine, with Appender and Arrow.
-- <img src="badges/stars/modernc-org--sqlite.svg" alt="143 stars" align="absmiddle"> [modernc.org/sqlite](https://github.com/modernc-org/sqlite) - SQLite translated from C, so database/sql gets an embedded database without cgo or a C toolchain.
-- <img src="badges/stars/skudra-go--ant.svg" alt="129 stars" align="absmiddle"> [ant](https://github.com/skudra-go/ant) - Typed ORM over plain structs with compiler-checked queries, change tracking and migrations.
+- <img src="badges/stars/modernc-org--sqlite.svg" alt="145 stars" align="absmiddle"> [modernc.org/sqlite](https://github.com/modernc-org/sqlite) - SQLite translated from C, so database/sql gets an embedded database without cgo or a C toolchain.
+- <img src="badges/stars/skudra-go--ant.svg" alt="133 stars" align="absmiddle"> [ant](https://github.com/skudra-go/ant) - Typed ORM over plain structs with compiler-checked queries, change tracking and migrations.
 
 ## Dependency Injection
 
@@ -117,7 +117,7 @@ Linters, build tools, debuggers, code generators and terminal tools for daily de
 - <img src="badges/stars/go-delve--delve.svg" alt="25k stars" align="absmiddle"> [delve](https://github.com/go-delve/delve) - Debugger with goroutine-aware breakpoints, core dump analysis and remote debugging over DAP.
 - <img src="badges/stars/air-verse--air.svg" alt="24k stars" align="absmiddle"> [air](https://github.com/air-verse/air) - Live reload that watches the tree, rebuilds and restarts the binary with a single config file.
 - <img src="badges/stars/golangci--golangci-lint.svg" alt="20k stars" align="absmiddle"> [golangci-lint](https://github.com/golangci/golangci-lint) - Linters runner that aggregates dozens of linters with caching, parallelism and a single config.
-- <img src="badges/stars/janosmiko--lfk.svg" alt="949 stars" align="absmiddle"> [lfk](https://github.com/janosmiko/lfk) - Kubernetes TUI with yazi-style Miller columns over the owner hierarchy, plus Helm and trivy.
+- <img src="badges/stars/janosmiko--lfk.svg" alt="952 stars" align="absmiddle"> [lfk](https://github.com/janosmiko/lfk) - Kubernetes TUI with yazi-style Miller columns over the owner hierarchy, plus Helm and trivy.
 - <img src="badges/stars/floatdrop--vanitypages.svg" alt="1 star" align="absmiddle"> [vanitypages](https://github.com/floatdrop/vanitypages) - Generates static sites for vanity import paths with module and package pages.
 
 ## Embedded & Hardware
@@ -143,7 +143,7 @@ Message brokers, streaming platforms and task queues.
 Protocol implementations, transports and low-level network plumbing.
 
 - <img src="badges/stars/pion--webrtc.svg" alt="17k stars" align="absmiddle"> [webrtc](https://github.com/pion/webrtc) - Pure implementation of the WebRTC stack: ICE, DTLS, SRTP, data channels and media tracks.
-- <img src="badges/stars/floatdrop--moq-go.svg" alt="3 stars" align="absmiddle"> [moq-go](https://github.com/floatdrop/moq-go) - Media over QUIC transport library and relay tracking the IETF MoQ drafts.
+- <img src="badges/stars/floatdrop--moq-go.svg" alt="4 stars" align="absmiddle"> [moq-go](https://github.com/floatdrop/moq-go) - Media over QUIC transport library and relay tracking the IETF MoQ drafts.
 
 ## Observability
 
