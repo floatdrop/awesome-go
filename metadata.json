@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "repos": {
     "Eyevinn/hi264": {
       "stars": 27,
@@ -17,10 +17,10 @@
       "language": "Go",
       "license": "MIT",
       "created_at": "2024-06-23T12:52:57Z",
-      "pushed_at": "2027-01-01T08:13:02Z"
+      "pushed_at": "2027-01-01T12:59:33Z"
     },
     "RoaringBitmap/roaring": {
-      "stars": 2960,
+      "stars": 2959,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -35,10 +35,10 @@
       "language": "Go",
       "license": "GPL-3.0",
       "created_at": "2017-10-12T14:31:40Z",
-      "pushed_at": "2027-01-01T08:44:08Z"
+      "pushed_at": "2027-01-02T09:33:57Z"
     },
     "alecthomas/kong": {
-      "stars": 3225,
+      "stars": 3224,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -47,7 +47,7 @@
       "pushed_at": "2026-12-28T01:34:18Z"
     },
     "alitto/pond": {
-      "stars": 2204,
+      "stars": 2203,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -56,7 +56,7 @@
       "pushed_at": "2026-10-24T13:52:11Z"
     },
     "allegro/bigcache": {
-      "stars": 8168,
+      "stars": 8167,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -65,13 +65,13 @@
       "pushed_at": "2026-12-14T13:43:08Z"
     },
     "bits-and-blooms/bitset": {
-      "stars": 1517,
+      "stars": 1516,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "BSD-3-Clause",
       "created_at": "2011-05-11T03:33:44Z",
-      "pushed_at": "2026-12-26T17:32:16Z"
+      "pushed_at": "2027-01-01T20:05:39Z"
     },
     "bits-and-blooms/bloom": {
       "stars": 2838,
@@ -83,7 +83,7 @@
       "pushed_at": "2026-12-24T22:33:41Z"
     },
     "blockloop/scan": {
-      "stars": 614,
+      "stars": 613,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -92,7 +92,7 @@
       "pushed_at": "2026-12-14T11:01:53Z"
     },
     "cenkalti/backoff": {
-      "stars": 4108,
+      "stars": 4111,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -101,22 +101,22 @@
       "pushed_at": "2026-12-27T16:23:07Z"
     },
     "charmbracelet/bubbletea": {
-      "stars": 46388,
+      "stars": 46409,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2020-01-10T21:04:03Z",
-      "pushed_at": "2027-01-01T10:02:20Z"
+      "pushed_at": "2027-01-02T06:29:31Z"
     },
     "charmbracelet/log": {
-      "stars": 3442,
+      "stars": 3443,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2022-12-02T18:04:11Z",
-      "pushed_at": "2026-11-30T08:10:05Z"
+      "pushed_at": "2027-01-02T06:30:23Z"
     },
     "duckdb/duckdb-go": {
       "stars": 322,
@@ -129,7 +129,7 @@
       "pushed_at": "2026-12-30T13:44:54Z"
     },
     "etcd-io/etcd": {
-      "stars": 52934,
+      "stars": 52945,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -184,13 +184,13 @@
       "pushed_at": "2026-11-13T05:57:14Z"
     },
     "gin-gonic/gin": {
-      "stars": 89909,
+      "stars": 89922,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2014-06-16T23:57:25Z",
-      "pushed_at": "2027-01-01T07:26:46Z"
+      "pushed_at": "2027-01-02T07:11:13Z"
     },
     "go-chi/chi": {
       "stars": 23356,
@@ -202,7 +202,7 @@
       "pushed_at": "2026-12-07T13:51:39Z"
     },
     "go-delve/delve": {
-      "stars": 24999,
+      "stars": 24998,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -211,7 +211,7 @@
       "pushed_at": "2026-12-18T15:55:55Z"
     },
     "go-ozzo/ozzo-validation": {
-      "stars": 4165,
+      "stars": 4164,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -220,7 +220,7 @@
       "pushed_at": "2026-12-18T19:53:52Z"
     },
     "go-playground/validator": {
-      "stars": 20256,
+      "stars": 20255,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -229,7 +229,7 @@
       "pushed_at": "2027-01-01T05:14:17Z"
     },
     "golang/groupcache": {
-      "stars": 13339,
+      "stars": 13338,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -238,13 +238,13 @@
       "pushed_at": "2024-11-29T21:07:26Z"
     },
     "golangci/golangci-lint": {
-      "stars": 19626,
+      "stars": 19630,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "GPL-3.0",
       "created_at": "2018-05-04T13:41:15Z",
-      "pushed_at": "2026-12-30T06:50:01Z"
+      "pushed_at": "2027-01-01T13:11:36Z"
     },
     "google/go-cmp": {
       "stars": 4680,
@@ -256,13 +256,13 @@
       "pushed_at": "2026-11-13T20:44:49Z"
     },
     "jackc/pgx": {
-      "stars": 14597,
+      "stars": 14598,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2013-03-30T19:06:26Z",
-      "pushed_at": "2026-12-31T22:27:16Z"
+      "pushed_at": "2027-01-02T01:43:30Z"
     },
     "janosmiko/lfk": {
       "stars": 964,
@@ -274,16 +274,16 @@
       "pushed_at": "2026-12-28T10:29:01Z"
     },
     "jesseduffield/lazygit": {
-      "stars": 84906,
+      "stars": 84934,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2018-05-19T00:53:06Z",
-      "pushed_at": "2027-01-01T09:42:56Z"
+      "pushed_at": "2027-01-01T11:16:33Z"
     },
     "junegunn/fzf": {
-      "stars": 85189,
+      "stars": 85207,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -292,7 +292,7 @@
       "pushed_at": "2026-12-27T10:07:22Z"
     },
     "knadh/koanf": {
-      "stars": 4265,
+      "stars": 4264,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -301,7 +301,7 @@
       "pushed_at": "2027-01-01T03:20:13Z"
     },
     "maypok86/otter": {
-      "stars": 2739,
+      "stars": 2740,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -319,7 +319,7 @@
       "pushed_at": "2026-12-30T20:50:30Z"
     },
     "nats-io/nats.go": {
-      "stars": 6837,
+      "stars": 6835,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -328,7 +328,7 @@
       "pushed_at": "2026-12-28T16:04:54Z"
     },
     "open-telemetry/opentelemetry-go": {
-      "stars": 6642,
+      "stars": 6644,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -346,7 +346,7 @@
       "pushed_at": "2026-10-26T16:18:21Z"
     },
     "pion/opus": {
-      "stars": 564,
+      "stars": 565,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -355,13 +355,13 @@
       "pushed_at": "2026-12-30T16:42:47Z"
     },
     "pion/webrtc": {
-      "stars": 17009,
+      "stars": 17013,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2018-05-18T23:10:05Z",
-      "pushed_at": "2026-12-31T13:27:00Z"
+      "pushed_at": "2027-01-02T04:05:03Z"
     },
     "redis/go-redis": {
       "stars": 22297,
@@ -382,16 +382,16 @@
       "pushed_at": "2026-12-31T15:41:36Z"
     },
     "skudra-go/ant": {
-      "stars": 159,
+      "stars": 160,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2026-11-01T21:07:00Z",
-      "pushed_at": "2027-01-01T06:23:25Z"
+      "pushed_at": "2027-01-02T07:41:24Z"
     },
     "sony/gobreaker": {
-      "stars": 3724,
+      "stars": 3726,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -400,7 +400,7 @@
       "pushed_at": "2026-02-07T09:21:38Z"
     },
     "spf13/cobra": {
-      "stars": 45001,
+      "stars": 44998,
       "archived": false,
       "is_go": true,
       "language": "Go",
@@ -409,13 +409,13 @@
       "pushed_at": "2026-12-19T18:12:35Z"
     },
     "sqlc-dev/sqlc": {
-      "stars": 18722,
+      "stars": 18727,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2019-06-21T21:11:35Z",
-      "pushed_at": "2027-01-01T08:12:14Z"
+      "pushed_at": "2027-01-02T07:27:32Z"
     },
     "stretchr/testify": {
       "stars": 26267,
@@ -433,16 +433,16 @@
       "language": "Go",
       "license": "MIT",
       "created_at": "2018-07-18T15:04:31Z",
-      "pushed_at": "2027-01-01T10:27:40Z"
+      "pushed_at": "2027-01-02T03:02:45Z"
     },
     "tinygo-org/tinygo": {
-      "stars": 18295,
+      "stars": 18297,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "Other",
       "created_at": "2018-06-07T16:39:19Z",
-      "pushed_at": "2027-01-01T08:11:08Z"
+      "pushed_at": "2027-01-02T10:09:54Z"
     },
     "tphakala/go-flac": {
       "stars": 7,
@@ -454,13 +454,13 @@
       "pushed_at": "2026-12-28T13:32:26Z"
     },
     "wailsapp/wails": {
-      "stars": 37477,
+      "stars": 37483,
       "archived": false,
       "is_go": true,
       "language": "Go",
       "license": "MIT",
       "created_at": "2018-12-15T23:14:06Z",
-      "pushed_at": "2027-01-01T04:54:14Z"
+      "pushed_at": "2027-01-02T00:27:21Z"
     },
     "yandex/di": {
       "stars": 2,
